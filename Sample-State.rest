@@ -1,0 +1,45 @@
+# Sample State
+
+{
+  entities: {
+      Bills: {
+      1: {
+        id: 1,
+        totalBillAmount: 500,
+        owedAmount: 250,
+        owedUserId: 4,
+        owingUserId: 10
+        billSettled: false
+        dateCreated: 121215
+      },
+      2: {
+        totalBillAmount: 500,
+        owedAmount: 0,
+        owedUserId: 10,
+        owingUserId: 4
+        billSettled: true
+        dateCreated: 121215
+       }
+     }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "epicfire",
+        img_url: "epicfire.jpg"
+      }
+  },
+  ui: {
+    payform-modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    OwesForm: [""],
+  },
+  session: {
+    id: 57,
+    username: "swag",
+    img_url: "swag.jpg"
+  }
+}
+ 
