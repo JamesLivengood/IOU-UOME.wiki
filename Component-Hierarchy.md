@@ -2,27 +2,22 @@
 ## General
 > App
 >> Header Bar
->> Main Page
->> Side Bar (available everywhere after log-in)
->> Pay Form (available everywhere after log-in)
+>> Left Side Bar (available everywhere after log-in)
 
 ## Session Form
 > SessionFormContainer
 >> SessionForm
 
-## Settings Page
-> SettingsFormContainer
->> SettingsForm
+## Dashboard
+> OutstandingOwesList
+>> OwesItem
+>> "Add a bill" and "Settle up" button 
 
-## Home Page
-> FriendsTransactionsList
->> TransactionsItem
-
-## Profile Show Page
+## Friend Interaction Show Page
 > ShowPageContainer
->> TransactionsList
->>> TransactionsItem
+>> OutstandingOwesList
+>>> OwesItem
 
 ## Pay Form
-> PayFormContainer
->> PayForm
+> CreateOwesContainer
+>> OwesForm
