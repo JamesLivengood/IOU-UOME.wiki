@@ -13,6 +13,8 @@
 >> OwesItem
 >> "Add a bill" and "Settle up" button 
 
+![](https://i.imgur.com/uVHbdYH.png)
+
 ## Friend Interaction Show Page
 > ShowPageContainer
 >> OutstandingOwesList
