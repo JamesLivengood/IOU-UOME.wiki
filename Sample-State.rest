@@ -10,6 +10,7 @@
         owedUserId: 4,
         owingUserId: 10
         billSettled: false
+        friendIds: [2, 123, 23]
         dateCreated: 121215
       },
       2: {
@@ -18,6 +19,7 @@
         owedUserId: 10,
         owingUserId: 4
         billSettled: true
+        friendIds: [10, 12]
         dateCreated: 121215
        }
      }
