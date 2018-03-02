@@ -8,6 +8,13 @@ Friends Join Table
 - user1 id
 - user2 id
 
+Groups
+- group owner id
+
+Group Join Table
+- group id
+- group member id
+
 Bills
 - total bill amount
 - amount owed
