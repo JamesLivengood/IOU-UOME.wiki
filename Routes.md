@@ -7,7 +7,8 @@
 /group/:groupid - will show all owes within group* 
 * (will have button to modal to create new owe)
 
-##API Endpoints
+
+## API Endpoints
 
 ### users
 GET /api/users - returns the user information for the User Search feature
