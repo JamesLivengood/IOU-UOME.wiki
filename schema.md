@@ -19,7 +19,6 @@ Bills
 - total bill amount
 - amount owed
 - owed by user id (which user owes money)
-- owed to user id (which user is owed money)
 - settled (boolean)
 
 
