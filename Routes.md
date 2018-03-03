@@ -20,7 +20,7 @@ get "/search", to: "users#search" - returns the user information for the User Se
 
 POST /api/users - sign up
 
-### owes
+### owe related backend routes
 
 GET /api/owes - returns owes for logged in user
 GET /api/owes/:friendId - returns owes between logged in user and friend
@@ -28,17 +28,17 @@ POST /api/owes - create owe
 
 (dashboard will have ability to create new owe in either a friendship or group by search, but that will then fire off the route under friendship or group)
 
-### payments
+### payment related backend routes
 
 POST /api/:oweId/payment - create payment under specific owe
 
-### friendship page
+### friendship related backend routes
 
 GET /api/friends/:friend_id
 
 POST /api/friends/:friend_id/owe
 
-### group page
+### group related backend routes
 GET /api/group/:group_id
 
 POST /api/friends/:group_id/owe
