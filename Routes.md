@@ -14,7 +14,7 @@
 
 ## API Endpoints
 
-### users
+### user related backend routes
 
 get "/search", to: "users#search" - returns the user information for the User Search feature
 
