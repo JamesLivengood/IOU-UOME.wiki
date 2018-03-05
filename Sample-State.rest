@@ -32,7 +32,7 @@
       }
   },
   ui: {
-    payform-modal: true/false
+    payformModal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
