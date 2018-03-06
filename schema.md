@@ -2,23 +2,25 @@ Users
 - username
 - password_digest
 - session_token
-- current balance
+- current_total_balance
 
 Friends Join Table
-- user1 id
-- user2 id
+- user1_id
+- user2_id
 
 Groups
-- group owner id
+- group_owner_id
 
 Group Join Table
-- group id
-- group member id
+- group_id
+- group_member id
 
 Bills
-- total bill amount
-- amount owed
-- owed by user id (which user owes money)
-- settled (boolean)
+- total_bill_amount
+- amount_originally_owed
+- owed_by_user_id (which user owes money)
 
-
+Payments
+- bill_id
+- paying_user_id
+- payment_amount
