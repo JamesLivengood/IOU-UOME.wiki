@@ -2,7 +2,7 @@ Users
 - username
 - password_digest
 - session_token
-- current_total_balance
+- current_user_balance
 
 Friends Join Table
 - user1_id
